@@ -502,14 +502,7 @@ function hobbyRecord(){return `<div class="chartgrid">
   <div class="sub" style="margin-top:30px">${ico('game',16)}게임 목록</div>
   ${gameList()}`}
 /* 문서 목록 — href 가 있으면 사이트 안에서 바로 펼쳐 봅니다. 파일은 assets/docs/ 에 둡니다 */
-const HOBBY_DOCS=[
-  {id:'guild',i:'spec',t:'길드 운영 사례 정리',m:'PDF · 8쪽',href:'assets/docs/guild-ops-case.pdf',
-   d:'카운터사이드 길드 「Time」을 2020년부터 서비스 종료까지 운영한 기록입니다. 규칙을 그렇게 정한 이유, 다른 길드와의 합병 협의, 미접 처리와 인원 이탈 대응을 사건별로 정리했습니다. 공지한 규칙 원문과 모집 글, 합병 협의 기록을 함께 실었습니다.'},
-  {id:'analysis',i:'doc',t:'게임 분석 문서',m:'PDF · 6쪽',href:'assets/docs/game-analysis.pdf',
-   d:'한 게임이 5년 넘게 서비스된 이유를 PEST와 소비자행동 이론으로 정리했습니다. 운영 이슈로 나빠진 여론이 사과문과 소통으로 돌아선 과정을 운영 관점에서 함께 다룹니다.'},
-  {i:'content',t:'플레이 기록 원본',m:'요청 시 제공',
-   d:'게임 목록을 플랫폼·첫 플레이 시기·플레이 이유로 정리한 표입니다. 이 화면의 그래프가 이 표에서 나옵니다.'}
-];
+const HOBBY_DOCS = [];
 function docViewer(d){return `<a class="crumb" href="#/hobby/game/docs">${ico('doc',15)} 문서</a>
   <div class="sechead">${ico(d.i,20)}<h2 class="d2">${d.t}</h2>
     <a class="cap" href="${d.href}" target="_blank" rel="noopener">새 탭에서 열기 ↗</a></div>

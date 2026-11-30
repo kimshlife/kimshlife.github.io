@@ -100,7 +100,7 @@ const JOURNAL = {
       { title: '합병 전에 규칙과 구성원의 동의를 확인했습니다', body: '2024년 6월 다른 길드의 합병 제안을 받은 뒤 운영진·길드원 의견을 먼저 모았습니다. 상대의 활동 상태를 확인하고 우리 규칙을 미리 알리는 것을 조건으로 정했으며, 일괄 이동 대신 동의한 사람만 개별적으로 들어오도록 했습니다. 상대 열세 명 중 여섯 명이 합류했습니다. 일상 운영은 네 명의 운영진과 나누고 합병 같은 중대 결정은 직접 맡았습니다.' }
     ],
     disclosure: '직무 경력이 아닌 취미 활동입니다.',
-    links: [{ t: '길드 운영 기록 PDF', href: 'assets/docs/guild-ops-case.pdf' }, { t: '게임 분석 기록 PDF', href: 'assets/docs/game-analysis.pdf' }]
+    links: []
   },
   quality: {
     title: '품질보증과 업무 개선', period: '2020.06.17 – 2022.07.11', team: '제조업 품질보증부 · 사원', backTarget: 'journey',

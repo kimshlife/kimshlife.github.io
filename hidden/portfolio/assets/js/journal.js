@@ -113,7 +113,7 @@
       return;
     }
     if (hash.startsWith('#/hobby/game/docs/')) {
-      location.replace(hash.endsWith('/guild') ? '#/works/guild' : '/assets/docs/game-analysis.pdf');
+      location.replace('#/works/guild');
       return;
     }
     if (dialog.open) dialog.close();

@@ -260,3 +260,18 @@ figcaption { color:var(--muted); font-size:13px; line-height:1.65; margin-top:10
   .personal-notes { display:none; }
   .site-footer { margin-top:20px; }
 }
+
+/* 기술은 용도별로 묶고, 도구명과 사용 경험을 같은 순서로 표시합니다. */
+.skills-intro { margin:-12px 0 28px; color:var(--muted); font-size:16px; }
+.skills-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; align-items:start; }
+.skill-category { padding:24px; border:1px solid var(--line); border-radius:12px; background:#fff; }
+.skill-category h3 { font-size:17px; color:var(--accent); padding-bottom:16px; border-bottom:1px solid var(--line); }
+.skill-category dl { margin:0; }
+.skill-entry { margin-top:20px; }
+.skill-entry dt { display:flex; align-items:center; flex-wrap:wrap; gap:10px; font-size:18px; font-weight:650; line-height:1.5; }
+.skill-logos { display:inline-flex; gap:6px; align-items:center; flex-shrink:0; }
+.skill-logos img { width:28px; height:28px; object-fit:contain; }
+.skill-entry dd { margin:9px 0 0; font-size:16px; line-height:1.75; color:#555d58; }
+.office-experience li + li { margin-top:7px; }
+.office-experience strong { color:var(--ink); font-weight:600; }
+@media(max-width:650px) { .skills-grid { grid-template-columns:1fr; } .skill-category { padding:20px; } }
