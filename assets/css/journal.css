@@ -271,6 +271,7 @@ figcaption { color:var(--muted); font-size:13px; line-height:1.65; margin-top:10
 .skill-entry dt { display:flex; align-items:center; flex-wrap:wrap; gap:10px; font-size:18px; font-weight:650; line-height:1.5; }
 .skill-logos { display:inline-flex; gap:6px; align-items:center; flex-shrink:0; }
 .skill-logos img { width:28px; height:28px; object-fit:contain; }
+.skill-rating { display:inline-block; font-size:19px; line-height:1.5; letter-spacing:2px; color:var(--accent); white-space:nowrap; }
 .skill-entry dd { margin:9px 0 0; font-size:16px; line-height:1.75; color:#555d58; }
 .office-experience li + li { margin-top:7px; }
 .office-experience strong { color:var(--ink); font-weight:600; }
