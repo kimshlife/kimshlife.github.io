@@ -72,6 +72,16 @@ ul { margin:0; padding:0; list-style:none; }
 .project-date { font-size:12px; color:var(--muted); white-space:nowrap; font-variant-numeric:tabular-nums; }
 .project-description { margin-top:8px; font-size:16px; }
 .project-contribution { margin-top:3px; font-size:14px; color:var(--muted); }
+.project-features { margin:10px 0; font-size:14px; color:var(--accent); line-height:1.7; }
+.project-features strong,.project-contribution strong { margin-right:6px; font-weight:600; }
+.work-summary,.work-role { display:block; }
+.work-role { margin-top:6px; font-size:14px; color:var(--muted); }
+.project-overview { margin:24px 0 0; border-block:1px solid var(--line); }
+.project-overview div { display:grid; grid-template-columns:110px minmax(0,1fr); gap:18px; padding:16px 0; }
+.project-overview div+div { border-top:1px solid var(--line); }
+.project-overview dt { font-weight:600; font-size:16px; }
+.project-overview dd { margin:0; font-size:16px; color:#505752; }
+@media(max-width:650px) { .project-overview div { grid-template-columns:1fr; gap:6px; } }
 .earlier-work { margin-top:66px; }
 .earlier-work .section-heading { border-top:0; padding-top:0; margin-bottom:19px; }
 .earlier-work .section-heading h2 { font-size:19px; }

@@ -19,6 +19,11 @@
     return `<section class="story"><h2>${escape(story.title)}</h2><p>${escape(story.body)}</p>${story.image ? `<figure class="story-figure"><button class="image-button" type="button" data-image="${escape(story.image)}" data-caption="${escape(story.caption)}" aria-label="이미지 확대: ${escape(story.caption)}"><img src="${escape(story.image)}" alt="${escape(story.caption)}" loading="lazy"></button><figcaption>${escape(story.caption)} <span>클릭해서 크게 보기</span></figcaption></figure>` : ''}</section>`;
   }
 
+  function overviewHTML(project) {
+    if (!project.overview) return '';
+    return `<dl class="project-overview">${project.overview.map(([label, value]) => `<div><dt>${escape(label)}</dt><dd>${escape(value)}</dd></div>`).join('')}</dl>`;
+  }
+
   function renderProject(key) {
     const project = projectFor(key);
     if (!project) return false;
@@ -32,7 +37,7 @@
     const hero = cardImage ? `<figure class="detail-cover"><img src="${escape(cardImage.getAttribute('src'))}" alt="${escape(cardImage.alt)}" width="${cardImage.getAttribute('width')}" height="${cardImage.getAttribute('height')}" fetchpriority="high"></figure>` : '';
     detail.innerHTML = `<a class="back-link" href="#${escape(backTarget)}">← ${escape(backLabel)}</a>
       <header class="detail-header"><p class="eyebrow">${escape(project.period)}</p><h1>${escape(project.title)}</h1><p class="detail-subtitle">${escape(project.subtitle)}</p><dl class="project-meta"><div><dt>참여</dt><dd>${escape(project.team)}</dd></div></dl></header>
-      <div class="detail-body">${hero}<section class="detail-section"><h2>작업 소개</h2><p>${escape(project.intro)}</p></section><section class="detail-section"><h2>제가 맡은 일</h2><ul>${project.tasks.map(task => `<li>${escape(task)}</li>`).join('')}</ul>${project.disclosure ? `<p class="note">${escape(project.disclosure)}</p>` : ''}</section>
+      <div class="detail-body">${hero}<section class="detail-section"><h2>${project.overview ? '프로젝트 소개' : '작업 소개'}</h2><p>${escape(project.intro)}</p>${overviewHTML(project)}</section><section class="detail-section"><h2>제가 맡은 일</h2><ul>${project.tasks.map(task => `<li>${escape(task)}</li>`).join('')}</ul>${project.disclosure ? `<p class="note">${escape(project.disclosure)}</p>` : ''}</section>
       ${project.cover ? `<figure class="detail-cover"><img src="${escape(project.cover)}" alt="${escape(project.coverAlt)}" loading="lazy"></figure>` : ''}
       ${project.stories.map(storyHTML).join('')}${links.length ? `<div class="detail-links">${links.map(linkHTML).join('')}</div>` : ''}
       <nav class="detail-navigation" aria-label="다른 작업"><a href="#${escape(backTarget)}">← ${escape(backLabel)}</a>${key === 'workshop' ? '<a href="#/works/bodybuilder">BodyBuilder →</a>' : `<a href="${routeFor(nextKey)}">${escape(next.title)} →</a>`}</nav></div>`;
